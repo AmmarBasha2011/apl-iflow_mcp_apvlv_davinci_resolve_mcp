@@ -1,0 +1,20 @@
+{
+  "name": "iflow_mcp_apvlv_davinci_resolve_mcp",
+  "package": "iflow-mcp_apvlv-davinci-resolve-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة iflow_mcp_apvlv_davinci_resolve_mcp — مكتبة resolve_mcp للغة APL للغة APL",
+  "description": "مكتبة resolve_mcp للغة APL. كلمات عربية للغة APL تلف حزمة resolve_mcp.",
+  "entry": "iflow_mcp_apvlv_davinci_resolve_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iflow-mcp_apvlv-davinci-resolve-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iflow_mcp_apvlv_davinci_resolve_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iflow_mcp_apvlv_davinci_resolve_mcp"
+}

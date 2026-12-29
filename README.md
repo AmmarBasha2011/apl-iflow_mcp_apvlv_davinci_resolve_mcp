@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة iflow_mcp_apvlv_davinci_resolve_mcp للغة APL
 
 مكتبة resolve_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `resolve_mcp`.
